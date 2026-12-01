@@ -14,7 +14,7 @@
    sec: true     draws a smaller marker (secondary paper type)
    ===================================================================== */
 
-window.LAST_VERIFIED = "2026-11-18";
+window.LAST_VERIFIED = "2026-12-01";
 
 window.CONFS = [
   {id:"ieeevr", name:"IEEE VR", where:"Melbourne · Feb 27 – Mar 3, 2027",
@@ -23,11 +23,11 @@ window.CONFS = [
    bands:[{s:"2027-05-10",e:"2027-05-14",lbl:"CHI 2027"},{s:"2028-05-08",e:"2028-05-12",lbl:"CHI 2028"}]},
   {id:"icmi", name:"ICMI", where:"2027 venue not announced",
    bands:[{s:"2027-10-04",e:"2027-10-08",lbl:"~ICMI 2027",est:true}]},
-  {id:"ismar", name:"ISMAR", where:"2027: Kobe · dates not announced",
-   bands:[{s:"2027-10-04",e:"2027-10-08",lbl:"~ISMAR 2027",est:true}]},
+  {id:"ismar", name:"ISMAR", where:"Kobe · Oct 11–15, 2027",
+   bands:[{s:"2027-10-11",e:"2027-10-15",lbl:"ISMAR 2027"}]},
   {id:"cscw", name:"CSCW", where:"Philadelphia · Oct 16–20, 2027",
    bands:[{s:"2027-10-16",e:"2027-10-20",lbl:"CSCW 2027"}]},
-  {id:"vrst", name:"VRST", where:"2026: Sendai, Nov 16–18",
+  {id:"vrst", name:"VRST", where:"2027 venue not announced · 2026: Sendai, Nov 16–18",
    bands:[{s:"2026-11-16",e:"2026-11-18",lbl:"VRST 2026"},{s:"2027-11-15",e:"2027-11-17",lbl:"~VRST 2027",est:true}]}
 ];
 
@@ -47,8 +47,9 @@ window.DEADLINES = [
    fmt:"Estimated from the 2027 schedule (abstract one week before)."},
   {id:"vr27sv", conf:"ieeevr", ed:"IEEE VR 2027", track:"sv", name:"Student volunteers", sub:"2027-01-09", notif:"2027-01-30", st:"ok",
    fmt:"Applications open Dec 1. About 25–30 h of work + orientation on Feb 26. Free registration, which cannot be used to register a paper."},
-  {id:"vr27wsp", conf:"ieeevr", ed:"IEEE VR 2027", track:"ws", name:"Workshop proposals (organisers)", sub:"2026-09-28", notif:"2026-10-12", st:"ok",
-   fmt:"Proposal and the workshop's call for papers are due together. Workshops run Feb 27–28, 2027."},
+  {id:"vr27wsp", conf:"ieeevr", ed:"IEEE VR 2027", track:"ws", name:"Workshop proposals (organisers)", sub:"2026-09-28", notif:"2026-10-12",
+   steps:[{d:"2027-01-07", lbl:"Workshop paper notifications (for DL proceedings)", act:true}, {d:"2027-01-12", lbl:"Workshop paper camera-ready (for DL proceedings)", act:true}], st:"ok",
+   fmt:"Proposal and the workshop's call for papers are due together. Workshops run Feb 27–28, 2027. The January dates apply only to workshops publishing papers in the IEEE Digital Library."},
 
   // CHI
   {id:"chi27p", conf:"chi", ed:"CHI 2027", track:"papers", name:"Papers", sub:"2026-09-10", notif:"2026-12-17", cr:"2027-02-18",
@@ -142,7 +143,7 @@ window.NOTES = [
     "Single review cycle: a paper is accepted as TVCG, accepted as conference paper, or rejected.",
     "Rejected papers are no longer moved to posters automatically; submit to the posters track (Dec 7) instead.",
     "All senior authors must volunteer as reviewers, or risk desk rejection.",
-    "Workshop proposals close Sep 28, 2026; results Oct 12.",
+    "Workshop proposals closed Sep 28, 2026; results Oct 12. Workshops publishing in the IEEE Digital Library notify their authors by Jan 7 and collect camera-ready papers by Jan 12, 2027.",
     "Doctoral Consortium: submission extended to Nov 22, 2026 (from Nov 10), about three weeks earlier than in 2026; notification Dec 22.",
     "Student volunteers: the free registration cannot be used to register an accepted paper."],
    src:[["Papers","https://ieeevr.org/2027/contribute/papers/"],["Posters","https://ieeevr.org/2027/contribute/posters/"],["Demos","https://ieeevr.org/2027/contribute/demos/"],["DC","https://ieeevr.org/2027/contribute/doctoral-consortium/"],["SVs","https://ieeevr.org/2027/contribute/student-volunteers/"],["Workshops","https://ieeevr.org/2027/contribute/workshops/"]]},
@@ -164,7 +165,7 @@ window.NOTES = [
     "Workshop proposals in 2026: Jan 23 (after extension), notification Feb 13."],
    src:[["2026 dates","https://icmi.acm.org/2026/important-dates/"],["Workshops 2026","https://icmi.acm.org/2026/workshops/"]]},
   {conf:"ismar", title:"ISMAR 2027 · Kobe", items:[
-    "ISMAR 2027 will be held in Kobe, Japan; conference dates and calls not announced yet. Dates estimated from ISMAR 2026 (Bari, Oct 5–9).",
+    "ISMAR 2027 will be held in Kobe, Japan, Oct 11–15, 2027 (one week later than ISMAR 2026). Calls not published yet; deadlines estimated from ISMAR 2026 (Bari, Oct 5–9).",
     "Papers are due in March, about six months before the conference: the earliest deadline of the autumn venues.",
     "2026 sequence: DC in early June, posters in late June, demos in mid-July.",
     "Student volunteers in 2026: applications June 8 – July 15, about 20 h of work, registration waived.",
@@ -179,11 +180,11 @@ window.NOTES = [
     "Workshop proposals in 2026: Apr 10, notification May 5."],
    src:[["CSCW 2027+","https://cscw.acm.org/rolling.html"],["CSCW 2027","https://cscw.acm.org/2027/"],["Posters 2026","https://cscw.acm.org/2026/posters.html"],["DC 2026","https://cscw.acm.org/2026/dc.html"],["SVs 2026","https://cscw.acm.org/2026/sv.html"],["Workshops 2026","https://cscw.acm.org/2026/workshops.html"]]},
   {conf:"vrst", title:"VRST", items:[
-    "VRST 2026 (Sendai, Nov 16–18): all deadlines have passed.",
+    "VRST 2026 (Sendai, Nov 16–18) is over; VRST 2027 venue and dates not announced yet.",
     "VRST 2027 estimate: papers late June, posters and demos early September, conference mid-November.",
     "No Doctoral Consortium in 2026.",
     "Posters and demos: 2 pp. incl. refs, light feedback, decision in about three weeks.",
-    "VRST 2026 student volunteer applications close Sep 30, 2026.",
+    "VRST 2026 student volunteer applications closed Sep 30, 2026.",
     "VRST has no workshop track."],
    src:[["Papers 2026","https://vrst.acm.org/vrst2026/cfp/"],["Posters/Demos 2026","https://vrst.acm.org/vrst2026/call-for-posters-demos/"],["SVs 2026","https://vrst.acm.org/vrst2026/call-for-student-volunteers/"]]}
 ];
