@@ -6,7 +6,9 @@
     {"name": "IEEE VR 2028", "url": "https://ieeevr.org/2028/"},
     {"name": "CHI 2029", "url": "https://chi2029.acm.org/"},
     {"name": "CSCW 2027 Posters", "url": "https://cscw.acm.org/2027/posters.html"},
-    {"name": "CHI 2028 Papers", "url": "https://chi2028.acm.org/authors/papers/"}
+    {"name": "CHI 2028 Papers", "url": "https://chi2028.acm.org/authors/papers/"},
+    {"name": "ISMAR 2027 Papers", "url": "https://www.ieeeismar.net/2027/call-for-papers/"},
+    {"name": "ISMAR 2027 Posters", "url": "https://www.ieeeismar.net/2027/call-for-posters/"}
   ],
   "calls": [
     {"name": "CHI 2027 Papers", "url": "https://chi2027.acm.org/authors/papers/", "anchor": "Important Dates"},
